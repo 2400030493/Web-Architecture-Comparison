@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Web Architecture Comparison</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Web Architecture Comparison</h1>
+        <p>Understanding the Evolution of Web 1.0, Web 2.0 and Web3</p>
+    </header>
+
+    <main>
+
+        <!-- Architecture Selection -->
+
+        <section class="cards">
+
+            <button class="architecture-card selected"
+                    type="button"
+                    data-type="web1">
+
+                <span class="number">01</span>
+                <h2>Web 1.0</h2>
+                <h3>Read-Only Web</h3>
+                <p>Static websites and limited user interaction.</p>
+                <span class="card-action">Explore Architecture →</span>
+
+            </button>
+
+
+            <button class="architecture-card"
+                    type="button"
+                    data-type="web2">
+
+                <span class="number">02</span>
+                <h2>Web 2.0</h2>
+                <h3>Read-Write Web</h3>
+                <p>Dynamic websites and user-generated content.</p>
+                <span class="card-action">Explore Architecture →</span>
+
+            </button>
+
+
+            <button class="architecture-card"
+                    type="button"
+                    data-type="web3">
+
+                <span class="number">03</span>
+                <h2>Web3</h2>
+                <h3>Decentralized Web</h3>
+                <p>Blockchain, smart contracts and digital ownership.</p>
+                <span class="card-action">Explore Architecture →</span>
+
+            </button>
+
+        </section>
+
+
+        <!-- Architecture Diagram -->
+
+        <section class="section">
+
+            <h2 id="architectureTitle">Web 1.0 Architecture</h2>
+
+            <p id="architectureDescription"></p>
+
+            <div id="architectureDiagram" class="diagram"></div>
+
+            <div class="controls">
+
+                <button id="simulateButton" type="button">
+                    Simulate Data Flow
+                </button>
+
+                <button id="resetButton" class="reset-button" type="button">
+                    Reset
+                </button>
+
+            </div>
+
+            <p id="flowStatus" class="status" aria-live="polite">
+                Ready to simulate data flow.
+            </p>
+
+        </section>
+
+
+        <!-- Architecture Components -->
+
+        <section class="section">
+
+            <h2>Architecture Components</h2>
+
+            <p class="subheading">
+                Understand the purpose of each architecture component.
+            </p>
+
+            <div id="componentContainer" class="component-grid"></div>
+
+        </section>
+
+
+        <!-- Comparison Table -->
+
+        <section class="section">
+
+            <h2>Comparison of Web Architectures</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Criteria</th>
+                            <th>Web 1.0</th>
+                            <th>Web 2.0</th>
+                            <th>Web3</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Concept</td>
+                            <td>Read-Only Web</td>
+                            <td>Read-Write Web</td>
+                            <td>Decentralized Web</td>
+                        </tr>
+
+                        <tr>
+                            <td>Architecture</td>
+                            <td>Static Client-Server</td>
+                            <td>Multi-Tier Architecture</td>
+                            <td>Decentralized Application</td>
+                        </tr>
+
+                        <tr>
+                            <td>User Role</td>
+                            <td>Content Consumer</td>
+                            <td>Content Creator and Consumer</td>
+                            <td>Participant and Asset Owner</td>
+                        </tr>
+
+                        <tr>
+                            <td>Content</td>
+                            <td>Mostly Static</td>
+                            <td>Dynamic and Interactive</td>
+                            <td>Application and Blockchain Data</td>
+                        </tr>
+
+                        <tr>
+                            <td>Data Storage</td>
+                            <td>Server Files</td>
+                            <td>Centralized Databases</td>
+                            <td>Blockchain and Off-Chain Storage</td>
+                        </tr>
+
+                        <tr>
+                            <td>Control</td>
+                            <td>Website Owner</td>
+                            <td>Platform Provider</td>
+                            <td>Distributed Network and Protocols</td>
+                        </tr>
+
+                        <tr>
+                            <td>Interaction</td>
+                            <td>Limited</td>
+                            <td>High</td>
+                            <td>Wallet and Smart Contract Based</td>
+                        </tr>
+
+                        <tr>
+                            <td>Security</td>
+                            <td>Server-Based Security</td>
+                            <td>Platform and Server Security</td>
+                            <td>Cryptography and Consensus</td>
+                        </tr>
+
+                        <tr>
+                            <td>Technologies</td>
+                            <td>HTML, CSS</td>
+                            <td>JavaScript, APIs, Databases</td>
+                            <td>Blockchain, Solidity, Wallets, IPFS</td>
+                        </tr>
+
+                        <tr>
+                            <td>Examples</td>
+                            <td>Early Static Websites</td>
+                            <td>YouTube, Facebook</td>
+                            <td>Uniswap, OpenSea</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            Web Architecture Comparison | Web3 with Blockchain Technology
+        </footer>
+
+    </main>
+
+</body>
+</html>
